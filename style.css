@@ -1,0 +1,124 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Montserrat", sans-serif;
+    user-select: none;
+}
+body,html{
+    width: 100%;
+    height: 100%;
+}
+section{
+    padding: 0 20px;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #f7e3fd;
+}
+section>.accordian{
+    max-width: 500px;
+    background-color: #fff;
+    padding: 15px;
+    border-radius: 6px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+section>.accordian>.ac{
+    margin-top: 10px;
+    background-color: #f0f5ff;
+    border: 1px solid #d2e1ff;
+    border-radius: 6px;
+    overflow: hidden;
+    position: relative;
+}
+section>.accordian>.ac::before{
+    content: '';
+    background-color: #86afff;
+    position: absolute;
+    width: 5px;
+    height: 100%;
+}
+section>.accordian>.ac:nth-child(2){
+    background-color: #f0fff8;
+    border: 1px solid #c0e8d0;
+}
+section>.accordian>.ac:nth-child(2)::before{
+    content: '';
+    background-color: #62bb7e;
+    position: absolute;
+    width: 5px;
+    height: 100%;
+}
+section>.accordian>.ac:nth-child(2)>.header>h3::after{
+    content: '😊';
+}
+section>.accordian>.ac:nth-child(3){
+    background-color: #fcfff0;
+    border: 1px solid #e7e8c0;
+}
+section>.accordian>.ac:nth-child(3)::before{
+    content: '';
+    background-color: #deda75;
+    position: absolute;
+    width: 5px;
+    height: 100%;
+}
+section>.accordian>.ac:nth-child(3)>.header>h3::after{
+    content: '🚀';
+}
+section>.accordian>.ac:nth-child(4){
+    background-color: #fff6f0;
+    border: 1px solid #e8d1c0;
+}
+section>.accordian>.ac:nth-child(4)::before{
+    content: '';
+    background-color: #dea675;
+    position: absolute;
+    width: 5px;
+    height: 100%;
+}
+section>.accordian>.ac:nth-child(4)>.header>h3::after{
+    content: '🌈';
+}
+section>.accordian>.ac:nth-child(5){
+    background-color: #fff0f9;
+    border: 1px solid #e8c0e5;
+}
+section>.accordian>.ac:nth-child(5)::before{
+    content: '';
+    background-color: #de75d7;
+    position: absolute;
+    width: 5px;
+    height: 100%;
+}
+section>.accordian>.ac:nth-child(5)>.header>h3::after{
+    content: '✨';
+}
+section>.accordian>.ac>.header{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    min-height: 50px;
+    padding: 0 15px;
+    cursor: pointer;
+}
+section>.accordian>.ac>.header>h3{
+    font-size: 14px;
+    font-weight: 500;
+}
+section>.accordian>.ac>.header>h3::after{
+    content: '🔥';
+}
+section>.accordian>.ac>.des{
+    padding: 0 20px;
+    font-size: 12px;
+    font-weight: 400;
+    height: 0;
+    transition: all .3s ease-in-out;
+}
+section>.accordian>.open{
+    padding-bottom: 10px;
+}
